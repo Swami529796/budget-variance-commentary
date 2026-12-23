@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+openpyxl>=3.1
+pyyaml>=6.0
+jinja2>=3.1
+pytest>=8.0    # only needed to run the tests

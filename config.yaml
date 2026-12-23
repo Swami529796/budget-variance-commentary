@@ -1,0 +1,64 @@
+# Settings for variance_commentary.py. Every value here has the same default inside the
+# script, so you only need to keep the lines you want to change.
+# File paths are relative to this file.
+
+report_title: Kaveri Snacks & Foods Pvt Ltd (sample data)
+
+files:
+  actuals: data/actuals.csv
+  budget: data/budget.csv
+  template: templates/commentary.yaml
+  output: output
+
+columns:                    # your column name for each field (same names in both files)
+  month: month              # any date in the month, e.g. 2026-11 or 2026-11-30
+  entity: cost_centre       # cost centre, entity or product line
+  account: account
+  account_type: account_type
+  amount: amount            # rupees; revenue and costs both positive
+  volume: volume            # optional: units sold or used (revenue and cost of sales rows)
+  rate: rate                # optional: price or cost per unit, used only to cross-check amount
+  prior_year: prior_year    # optional, actuals file only: same month last year
+
+account_types:              # the words your file uses for each type of account
+  revenue: [revenue, sales, income]
+  cost_of_sales: [cost_of_sales, cost of sales, cogs]
+  operating_expense: [operating_expense, opex, expense, overhead]
+
+fiscal_year_start_month: 4  # April
+volume_unit: cases
+volume_unit_singular: case
+
+# A line gets commentary only if its variance passes BOTH tests: at least `abs` rupees
+# AND at least `pct` per cent of its budget. An unbudgeted line needs only the rupee test.
+materiality:
+  month: {abs: 500000, pct: 5}
+  qtd:   {abs: 1000000, pct: 5}
+  ytd:   {abs: 1500000, pct: 5}
+
+flags:
+  timing_tolerance_pct: 25    # over in one month, under in the next, and the two net to within 25%
+  timing_min_abs: 500000      # each of the two months must be at least this big
+  recurring_months: 3         # same direction this many months running ...
+  recurring_min_abs: 200000   # ... and at least this big each month
+
+drivers:
+  min_share: 0.10             # name a volume or price driver only if it is at least 10% of the variance
+
+pvm:
+  product_column: entity      # which column identifies the product for price-volume-mix
+
+outlook:
+  run_rate: true              # also show a run-rate view of the full year
+
+# Account -> P&L line, in the order the lines appear in the Summary P&L.
+# An account that is not listed is reported and shown as "Unmapped ...".
+pl_lines:
+  Revenue: [Sales revenue]
+  Material cost: [Material cost]
+  Employee costs: [Salaries & wages]
+  Advertising & promotion: [Advertising & promotion, Market research]
+  Power & fuel: [Power & fuel]
+  Freight & warehousing: [Freight outward, Warehousing]
+  Other operating expenses: [Travel & conveyance, Repairs & maintenance, Rent, Office expenses,
+                             Software licences, Professional fees]

@@ -1,0 +1,56 @@
+# Wording of the drafted commentary. Change the words here, not in the code.
+# The texts are Jinja2 templates. Extra filters:
+#   rs   rupees in lakh or crore, e.g. Rs 12.4 lakh, Rs 1.23 crore (Indian grouping below 1 lakh)
+#   num  a number with Indian digit grouping, e.g. 12,34,567
+#   pct  a percentage with one decimal, e.g. 3.0%
+# Amounts arrive signed; "| abs" drops the sign where the words already say the direction.
+
+labels:
+  favourable: Favourable
+  unfavourable: Unfavourable
+
+direction:                  # how a variance is described for each kind of line
+  revenue: {up: above, down: below}
+  cost: {up: over, down: under}
+
+timing_words:               # what the opposite month's variance is called
+  revenue: {up: excess, down: shortfall}
+  cost: {up: overspend, down: underspend}
+
+# One sentence per material line. `drivers` and `flags` are filled in from the templates below.
+item: >-
+  {{ account }} ({{ entity }}) is {{ variance | abs | rs }}
+  {%- if pct is not none %} ({{ pct | abs | pct }}){% else %} (not budgeted){% endif %}
+  {{ direction }} budget, {{ label | lower }}{% if drivers %}: {{ drivers }}{% endif %}.
+  {%- for flag in flags %} {{ flag }}{% endfor %} [reason]
+
+volume_driver: >-
+  volume {{ quantity | abs | num }} {{ unit }} {{ 'above' if quantity > 0 else 'below' }} budget
+  ({{ effect | abs | rs }})
+
+price_driver: >-
+  a {{ change_pct | abs | pct }} {{ 'higher' if change_pct > 0 else 'lower' }}
+  {{ 'price' if revenue else 'cost per ' ~ unit_singular }} ({{ effect | abs | rs }})
+
+join_same: and
+join_offset: partly offset by
+
+timing_flag: >-
+  Likely timing: it reverses a {{ amount | abs | rs }} {{ other_words }} in {{ other_month }}.
+
+recurring_flag: >-
+  {{ label }} for {{ months }} months running, since {{ since }}.
+
+# The executive summary paragraph, one per period.
+summary: >-
+  {{ period }}: revenue {{ revenue.actual | rs }}, {{ revenue.variance | abs | rs }}
+  ({{ revenue.pct | abs | pct }}) {{ 'above' if revenue.variance > 0 else 'below' }} budget;
+  gross margin {{ gross_margin.actual | rs }} ({{ gm_pct_actual | pct }} of revenue against
+  {{ gm_pct_budget | pct }} budgeted), {{ gross_margin.variance | abs | rs }}
+  {{ 'above' if gross_margin.variance > 0 else 'below' }} budget;
+  EBITDA {{ ebitda.actual | rs }} against a budget of {{ ebitda.budget | rs }},
+  {{ ebitda.variance | abs | rs }} {{ 'favourable' if ebitda.variance > 0 else 'unfavourable' }}.
+  The three largest drivers were {{ drivers }}.
+
+summary_driver: >-
+  {{ account }} ({{ entity }}, {{ effect | abs | rs }} {{ label | lower }})

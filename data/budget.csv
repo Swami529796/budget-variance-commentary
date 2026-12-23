@@ -1,0 +1,301 @@
+month,cost_centre,account,account_type,amount,volume,rate
+2026-04,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2026-04,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2026-04,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2026-04,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2026-04,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2026-04,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2026-04,Beverages,Sales revenue,revenue,24300000,27000,900.0
+2026-04,Beverages,Material cost,cost_of_sales,13500000,27000,500.0
+2026-04,Marketing,Advertising & promotion,operating_expense,4500000,,
+2026-04,Marketing,Salaries & wages,operating_expense,800000,,
+2026-04,Marketing,Market research,operating_expense,300000,,
+2026-04,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-04,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-04,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-04,Plant Operations,Power & fuel,operating_expense,4400000,,
+2026-04,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-04,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-04,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-04,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-04,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-04,HR & Admin,Rent,operating_expense,800000,,
+2026-04,HR & Admin,Office expenses,operating_expense,300000,,
+2026-04,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-04,Finance & IT,Software licences,operating_expense,600000,,
+2026-04,Finance & IT,Professional fees,operating_expense,400000,,
+2026-05,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2026-05,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2026-05,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2026-05,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2026-05,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2026-05,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2026-05,Beverages,Sales revenue,revenue,26100000,29000,900.0
+2026-05,Beverages,Material cost,cost_of_sales,14500000,29000,500.0
+2026-05,Marketing,Advertising & promotion,operating_expense,5000000,,
+2026-05,Marketing,Salaries & wages,operating_expense,800000,,
+2026-05,Marketing,Market research,operating_expense,300000,,
+2026-05,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-05,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-05,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-05,Plant Operations,Power & fuel,operating_expense,4600000,,
+2026-05,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-05,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-05,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-05,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-05,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-05,HR & Admin,Rent,operating_expense,800000,,
+2026-05,HR & Admin,Office expenses,operating_expense,300000,,
+2026-05,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-05,Finance & IT,Software licences,operating_expense,600000,,
+2026-05,Finance & IT,Professional fees,operating_expense,400000,,
+2026-06,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2026-06,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2026-06,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2026-06,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2026-06,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2026-06,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2026-06,Beverages,Sales revenue,revenue,22500000,25000,900.0
+2026-06,Beverages,Material cost,cost_of_sales,12500000,25000,500.0
+2026-06,Marketing,Advertising & promotion,operating_expense,5000000,,
+2026-06,Marketing,Salaries & wages,operating_expense,800000,,
+2026-06,Marketing,Market research,operating_expense,300000,,
+2026-06,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-06,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-06,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-06,Plant Operations,Power & fuel,operating_expense,4200000,,
+2026-06,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-06,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-06,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-06,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-06,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-06,HR & Admin,Rent,operating_expense,800000,,
+2026-06,HR & Admin,Office expenses,operating_expense,300000,,
+2026-06,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-06,Finance & IT,Software licences,operating_expense,600000,,
+2026-06,Finance & IT,Professional fees,operating_expense,400000,,
+2026-07,Biscuits,Sales revenue,revenue,28500000,47500,600.0
+2026-07,Biscuits,Material cost,cost_of_sales,16387500,47500,345.0
+2026-07,Namkeen,Sales revenue,revenue,22800000,28500,800.0
+2026-07,Namkeen,Material cost,cost_of_sales,13395000,28500,470.0
+2026-07,Noodles,Sales revenue,revenue,17100000,23750,720.0
+2026-07,Noodles,Material cost,cost_of_sales,9737500,23750,410.0
+2026-07,Beverages,Sales revenue,revenue,17100000,19000,900.0
+2026-07,Beverages,Material cost,cost_of_sales,9500000,19000,500.0
+2026-07,Marketing,Advertising & promotion,operating_expense,4000000,,
+2026-07,Marketing,Salaries & wages,operating_expense,800000,,
+2026-07,Marketing,Market research,operating_expense,300000,,
+2026-07,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-07,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-07,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-07,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-07,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-07,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-07,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-07,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-07,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-07,HR & Admin,Rent,operating_expense,800000,,
+2026-07,HR & Admin,Office expenses,operating_expense,300000,,
+2026-07,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-07,Finance & IT,Software licences,operating_expense,600000,,
+2026-07,Finance & IT,Professional fees,operating_expense,400000,,
+2026-08,Biscuits,Sales revenue,revenue,28500000,47500,600.0
+2026-08,Biscuits,Material cost,cost_of_sales,16387500,47500,345.0
+2026-08,Namkeen,Sales revenue,revenue,22800000,28500,800.0
+2026-08,Namkeen,Material cost,cost_of_sales,13395000,28500,470.0
+2026-08,Noodles,Sales revenue,revenue,17100000,23750,720.0
+2026-08,Noodles,Material cost,cost_of_sales,9737500,23750,410.0
+2026-08,Beverages,Sales revenue,revenue,17100000,19000,900.0
+2026-08,Beverages,Material cost,cost_of_sales,9500000,19000,500.0
+2026-08,Marketing,Advertising & promotion,operating_expense,4000000,,
+2026-08,Marketing,Salaries & wages,operating_expense,800000,,
+2026-08,Marketing,Market research,operating_expense,300000,,
+2026-08,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-08,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-08,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-08,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-08,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-08,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-08,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-08,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-08,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-08,HR & Admin,Rent,operating_expense,800000,,
+2026-08,HR & Admin,Office expenses,operating_expense,300000,,
+2026-08,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-08,Finance & IT,Software licences,operating_expense,600000,,
+2026-08,Finance & IT,Professional fees,operating_expense,400000,,
+2026-09,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2026-09,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2026-09,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2026-09,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2026-09,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2026-09,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2026-09,Beverages,Sales revenue,revenue,18000000,20000,900.0
+2026-09,Beverages,Material cost,cost_of_sales,10000000,20000,500.0
+2026-09,Marketing,Advertising & promotion,operating_expense,5000000,,
+2026-09,Marketing,Salaries & wages,operating_expense,800000,,
+2026-09,Marketing,Market research,operating_expense,300000,,
+2026-09,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-09,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-09,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-09,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-09,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-09,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-09,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-09,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-09,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-09,HR & Admin,Rent,operating_expense,800000,,
+2026-09,HR & Admin,Office expenses,operating_expense,300000,,
+2026-09,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-09,Finance & IT,Software licences,operating_expense,600000,,
+2026-09,Finance & IT,Professional fees,operating_expense,400000,,
+2026-10,Biscuits,Sales revenue,revenue,33000000,55000,600.0
+2026-10,Biscuits,Material cost,cost_of_sales,18975000,55000,345.0
+2026-10,Namkeen,Sales revenue,revenue,26400000,33000,800.0
+2026-10,Namkeen,Material cost,cost_of_sales,15510000,33000,470.0
+2026-10,Noodles,Sales revenue,revenue,19800000,27500,720.0
+2026-10,Noodles,Material cost,cost_of_sales,11275000,27500,410.0
+2026-10,Beverages,Sales revenue,revenue,19800000,22000,900.0
+2026-10,Beverages,Material cost,cost_of_sales,11000000,22000,500.0
+2026-10,Marketing,Advertising & promotion,operating_expense,7000000,,
+2026-10,Marketing,Salaries & wages,operating_expense,800000,,
+2026-10,Marketing,Market research,operating_expense,300000,,
+2026-10,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-10,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-10,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-10,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-10,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-10,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-10,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-10,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-10,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-10,HR & Admin,Rent,operating_expense,800000,,
+2026-10,HR & Admin,Office expenses,operating_expense,300000,,
+2026-10,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-10,Finance & IT,Software licences,operating_expense,600000,,
+2026-10,Finance & IT,Professional fees,operating_expense,400000,,
+2026-11,Biscuits,Sales revenue,revenue,33000000,55000,600.0
+2026-11,Biscuits,Material cost,cost_of_sales,18975000,55000,345.0
+2026-11,Namkeen,Sales revenue,revenue,26400000,33000,800.0
+2026-11,Namkeen,Material cost,cost_of_sales,15510000,33000,470.0
+2026-11,Noodles,Sales revenue,revenue,19800000,27500,720.0
+2026-11,Noodles,Material cost,cost_of_sales,11275000,27500,410.0
+2026-11,Beverages,Sales revenue,revenue,19800000,22000,900.0
+2026-11,Beverages,Material cost,cost_of_sales,11000000,22000,500.0
+2026-11,Marketing,Advertising & promotion,operating_expense,5500000,,
+2026-11,Marketing,Salaries & wages,operating_expense,800000,,
+2026-11,Marketing,Market research,operating_expense,300000,,
+2026-11,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-11,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-11,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-11,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-11,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-11,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-11,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-11,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-11,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-11,HR & Admin,Rent,operating_expense,800000,,
+2026-11,HR & Admin,Office expenses,operating_expense,300000,,
+2026-11,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-11,Finance & IT,Software licences,operating_expense,600000,,
+2026-11,Finance & IT,Professional fees,operating_expense,400000,,
+2026-12,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2026-12,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2026-12,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2026-12,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2026-12,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2026-12,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2026-12,Beverages,Sales revenue,revenue,14400000,16000,900.0
+2026-12,Beverages,Material cost,cost_of_sales,8000000,16000,500.0
+2026-12,Marketing,Advertising & promotion,operating_expense,5000000,,
+2026-12,Marketing,Salaries & wages,operating_expense,800000,,
+2026-12,Marketing,Market research,operating_expense,300000,,
+2026-12,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2026-12,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2026-12,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2026-12,Plant Operations,Power & fuel,operating_expense,4000000,,
+2026-12,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2026-12,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2026-12,Supply Chain,Warehousing,operating_expense,1200000,,
+2026-12,Supply Chain,Salaries & wages,operating_expense,600000,,
+2026-12,HR & Admin,Salaries & wages,operating_expense,800000,,
+2026-12,HR & Admin,Rent,operating_expense,800000,,
+2026-12,HR & Admin,Office expenses,operating_expense,300000,,
+2026-12,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2026-12,Finance & IT,Software licences,operating_expense,600000,,
+2026-12,Finance & IT,Professional fees,operating_expense,400000,,
+2027-01,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2027-01,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2027-01,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2027-01,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2027-01,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2027-01,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2027-01,Beverages,Sales revenue,revenue,14400000,16000,900.0
+2027-01,Beverages,Material cost,cost_of_sales,8000000,16000,500.0
+2027-01,Marketing,Advertising & promotion,operating_expense,5000000,,
+2027-01,Marketing,Salaries & wages,operating_expense,800000,,
+2027-01,Marketing,Market research,operating_expense,300000,,
+2027-01,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2027-01,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2027-01,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2027-01,Plant Operations,Power & fuel,operating_expense,4000000,,
+2027-01,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2027-01,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2027-01,Supply Chain,Warehousing,operating_expense,1200000,,
+2027-01,Supply Chain,Salaries & wages,operating_expense,600000,,
+2027-01,HR & Admin,Salaries & wages,operating_expense,800000,,
+2027-01,HR & Admin,Rent,operating_expense,800000,,
+2027-01,HR & Admin,Office expenses,operating_expense,300000,,
+2027-01,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2027-01,Finance & IT,Software licences,operating_expense,600000,,
+2027-01,Finance & IT,Professional fees,operating_expense,400000,,
+2027-02,Biscuits,Sales revenue,revenue,30000000,50000,600.0
+2027-02,Biscuits,Material cost,cost_of_sales,17250000,50000,345.0
+2027-02,Namkeen,Sales revenue,revenue,24000000,30000,800.0
+2027-02,Namkeen,Material cost,cost_of_sales,14100000,30000,470.0
+2027-02,Noodles,Sales revenue,revenue,18000000,25000,720.0
+2027-02,Noodles,Material cost,cost_of_sales,10250000,25000,410.0
+2027-02,Beverages,Sales revenue,revenue,16200000,18000,900.0
+2027-02,Beverages,Material cost,cost_of_sales,9000000,18000,500.0
+2027-02,Marketing,Advertising & promotion,operating_expense,5000000,,
+2027-02,Marketing,Salaries & wages,operating_expense,800000,,
+2027-02,Marketing,Market research,operating_expense,300000,,
+2027-02,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2027-02,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2027-02,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2027-02,Plant Operations,Power & fuel,operating_expense,4000000,,
+2027-02,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2027-02,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2027-02,Supply Chain,Warehousing,operating_expense,1200000,,
+2027-02,Supply Chain,Salaries & wages,operating_expense,600000,,
+2027-02,HR & Admin,Salaries & wages,operating_expense,800000,,
+2027-02,HR & Admin,Rent,operating_expense,800000,,
+2027-02,HR & Admin,Office expenses,operating_expense,300000,,
+2027-02,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2027-02,Finance & IT,Software licences,operating_expense,600000,,
+2027-02,Finance & IT,Professional fees,operating_expense,400000,,
+2027-03,Biscuits,Sales revenue,revenue,30900000,51500,600.0
+2027-03,Biscuits,Material cost,cost_of_sales,17767500,51500,345.0
+2027-03,Namkeen,Sales revenue,revenue,24720000,30900,800.0
+2027-03,Namkeen,Material cost,cost_of_sales,14523000,30900,470.0
+2027-03,Noodles,Sales revenue,revenue,18540000,25750,720.0
+2027-03,Noodles,Material cost,cost_of_sales,10557500,25750,410.0
+2027-03,Beverages,Sales revenue,revenue,18540000,20600,900.0
+2027-03,Beverages,Material cost,cost_of_sales,10300000,20600,500.0
+2027-03,Marketing,Advertising & promotion,operating_expense,5000000,,
+2027-03,Marketing,Salaries & wages,operating_expense,800000,,
+2027-03,Marketing,Market research,operating_expense,300000,,
+2027-03,Sales & Distribution,Salaries & wages,operating_expense,3000000,,
+2027-03,Sales & Distribution,Travel & conveyance,operating_expense,600000,,
+2027-03,Sales & Distribution,Freight outward,operating_expense,3500000,,
+2027-03,Plant Operations,Power & fuel,operating_expense,4000000,,
+2027-03,Plant Operations,Repairs & maintenance,operating_expense,1000000,,
+2027-03,Plant Operations,Salaries & wages,operating_expense,4000000,,
+2027-03,Supply Chain,Warehousing,operating_expense,1200000,,
+2027-03,Supply Chain,Salaries & wages,operating_expense,600000,,
+2027-03,HR & Admin,Salaries & wages,operating_expense,800000,,
+2027-03,HR & Admin,Rent,operating_expense,800000,,
+2027-03,HR & Admin,Office expenses,operating_expense,300000,,
+2027-03,Finance & IT,Salaries & wages,operating_expense,1000000,,
+2027-03,Finance & IT,Software licences,operating_expense,600000,,
+2027-03,Finance & IT,Professional fees,operating_expense,400000,,
